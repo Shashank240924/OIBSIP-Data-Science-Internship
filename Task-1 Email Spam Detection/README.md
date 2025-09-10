@@ -30,7 +30,7 @@ python your_script_name.py
 Results
 The script will output the model's performance metrics and display a confusion matrix plot.
 
-Accuracy: Shows the overall percentage of correctly classified emails.
+Accuracy:  97.76%
 
 Classification Report: Provides more detailed metrics like Precision, Recall, and F1-score for both "Ham" and "Spam" classes.
 
