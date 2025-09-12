@@ -1,97 +1,37 @@
- Data Science Internship Projects – Oasis Infobyte (Shashank G)
-This repository contains three end-to-end Data Science projects completed as part of the AICTE-approved Oasis Infobyte Virtual Internship Program. Each project demonstrates skills in data preprocessing, model building, evaluation, and visualization using Python and popular ML libraries.
+ Data Science Internship Projects
+This repository contains three data science projects completed during the Oasis Infobyte virtual internship. Each project demonstrates skills in data analysis, model building, and visualization using Python.
 
- Projects Overview
-Task	Project Name	Description
-1️⃣	Email Spam Detection	Binary classification of SMS messages into spam or ham using Logistic Regression
-2️⃣	Car Price Prediction	Regression model to estimate used car selling prices based on features like age, fuel, and kms driven
-3️⃣	Unemployment Analysis	Visual analytics project exploring unemployment rates across Indian states using heatmaps and time trends
-✅ Folder Structure
-.
-├── Task-1-Email-Spam-Detection/
-│   ├── dataset/
-│   ├── results/
-│   ├── spam_classifier.py
-│   ├── README.md
-│   └── requirements.txt
-│
-├── Task-2-Unemployment-Analysis/
-│   ├── dataset/
-│   ├── results/
-│   ├── unemployment_analysis.py
-│   ├── README.md
-│   └── requirements.txt
-│
-├── Task-3-Car-Price-Prediction/
-│   ├── dataset/
-│   ├── results/
-│   ├── car_price_predictor.py
-│   ├── README.md
-│   └── requirements.txt
+1. Email Spam Detection 
+Goal: To classify text messages as either spam or ham (not spam).
 
+Methodology: A machine learning model (Logistic Regression) was trained on a dataset of messages. It achieved a high accuracy of 97.85%.
 
----
+Key Insight: The model was tuned to be highly effective at catching spam, with a Spam Recall of over 91%, which is crucial for a real-world application.
 
- Installation
-To install all dependencies for all projects at once, run:
+2. Unemployment Analysis 
+Goal: To visualize and understand unemployment trends across India.
 
-pip install -r requirements.txt
-Or, run inside any individual task folder:
-pip install -r Task-1-Email-Spam-Detection/requirements.txt
+Methodology: This project is focused on data analysis and visualization rather than a predictive model. It uses plots like heatmaps and bar charts to show key trends.
 
----
- 1. Email Spam Detection
+Key Insight: The analysis clearly visualizes the difference in unemployment rates between states, as well as the trend over time, which can be used to understand the impact of events like the Covid-19 pandemic.
 
-Goal: Classify messages as spam or ham using Logistic Regression
-Dataset: SMS Spam Collection Dataset
-Tech Stack: scikit-learn, pandas, matplotlib, seaborn
-Highlight: Applied threshold tuning to improve spam detection recall
+3. Car Price Prediction 
+Goal: To predict the selling price of used cars.
 
- Final Results
-Metric	Value
-Accuracy	97.85%
-Spam Recall	91.33%
-Spam F1-Score	91.95%
+Methodology: A regression model was trained to learn the relationship between a car's features (like age and mileage) and its price. The model achieved a high R 
+2
+  Score of 95.81%, indicating it can explain a large portion of the price variation.
 
----
- 2. Unemployment Analysis
+Key Insight: The project shows how to build an accurate predictive model that can be used to estimate a fair price for a used car.
 
-Goal: Visualize and analyze unemployment trends across Indian states
-Dataset: Unemployment in India (CMIE)
-Tech Stack: pandas, matplotlib, seaborn
-Highlight: State-wise heatmap, urban vs rural boxplot, top 10 states ranked by unemployment
+About the Author
+Author: Shashank G
 
-📈 Visualizations Saved
-Plot	Filename
-National Unemployment Trend (Line)	results/national_unemployment_trend.png
-State-wise Heatmap	results/statewise_heatmap.png
-Latest State-wise Barplot	results/statewise_barplot_latest.png
-Urban vs Rural Comparison	results/urban_vs_rural_boxplot.png
-Labour Participation Trend	results/labour_participation_trend.png
-Top 10 Highest Unemployment States	results/top10_unemployment_states.png
+Role: Final-Year B.Tech CSE Student
 
----
- 3. Car Price Prediction
+Contact: GitHub: Shashank240924 | LinkedIn: shashank-g-aa5369268
 
-Goal: Predict selling price of used cars using regression
-Dataset: Car Price Prediction - Used Cars
-Tech Stack: scikit-learn, joblib, pandas, seaborn
-Highlight: Achieved high accuracy using feature engineering (car age) and ensemble modeling
+Acknowledgements
+Oasis Infobyte: For providing a structured and organized internship program.
 
- Final Results
-Metric	Value
-R² Score	95.81%
-RMSE	0.9824
-
- Author
- Shashank G
- Final-Year B.Tech CSE 
- GitHub:Shashank240924 
- LinkedIn:shashank-g-aa5369268
-
----
-
- Acknowledgements
-
-Oasis Infobyte for providing a structured internship framework
-Kaggle for open-access datasets
+Kaggle: For providing excellent, open-access datasets that made these projects possible.
